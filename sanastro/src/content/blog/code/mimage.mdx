@@ -14,14 +14,40 @@ sortOrder: 6
 import { Image } from 'astro:assets';
 import thefinals from '../../../assets/blog/code/mimage/thefinals.png';
 
-connect at <a href="/apps/mimage" target="_blank" class="">sanalog.net/apps/mimage</a>.
-{/* <!-- this is a unique link where it's not external but still target _blank --> */}
+
+Connect at <a href="/apps/mimage" target="_blank" class="">sanalog.net/apps/mimage</a>.
+{/* this is a unique link where it's not external but still target _blank */}
+
+Or watch a quick demo:
+
+<iframe
+  src="https://www.youtube-nocookie.com/embed/SM_bYORa8QY"
+  title="mimage demo"
+  style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;"
+  loading="lazy"
+  allow="encrypted-media; picture-in-picture"
+  allowFullScreen
+></iframe>
+
+I love(d) <a href="https://imagemasker.github.io/old/" target="_blank" class="">Image Masker</a>. I still do, but it has since been <a href="https://imagemasker.github.io/old/" target="_blank" class="">updated</a> with a bunch of features useless to me, as well as what is frankly not a good user experience.
+
+Mimage used to be a fork of Image Masker that stripped most of its superfluous features (and a core feature--masking, which is very ironic). It was okay for my needs but I found myself not using it as much as the original Image Masker. The reason? It was slow. As someone who obnoxiously repeats opening and closing tabs, my impatient ass could not handle waiting a few seconds for the app to load. Once it was loaded, the suboptimal UX flow didn't help either.
+
+The new (Dec 2026) version of Mimage is rebuilt from scratch, not using the Image Masker core any more. It's expressly built for my personal use case--the small edits I do all the time, like cropping a screenshot, annotating it, then exporting it. It focuses on being as fast and seamless as possible.
+
+### Interesting features
+
+- A central command menu with a tree structure. Traverse by using the <kbd>Q W E R</kbd> and <kbd>A S D F</kbd> rows to choose tools and actions.
+- Keyboard-focused UX. Press <kbd>/</kbd> to search for a command by name, or <kbd>?</kbd> to see all shortcuts.
+- An export shelf that keeps snapshots you can return to. Acts like a clipboard you can use to manage versions or revision history.
+
+It's not particularly friendly, but mastering the command tree traversal will allow you to perform actions super fast.
 
 # mimage+
 
 ## Grid and Stretch Tool
 
-connect at <a href="/apps/stretchgrid" target="_blank" class="">sanalog.net/apps/stretchgrid</a>.
+Connect at <a href="/apps/stretchgrid" target="_blank" class="">sanalog.net/apps/stretchgrid</a>.
 
 There is not much to this tool. It modifies images with arbitrary pixel stretches in a randomised grid. There are fewer than ten parameters and every option provides a live preview, so I will not explain each function or make a guide. But I have included some insight behind the code so one can modify it for their needs.
 
